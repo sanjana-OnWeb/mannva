@@ -1,0 +1,69 @@
+/* ================= TABLETS ================= */
+
+@media (max-width: 992px){
+
+    .hero-content h1{
+        font-size: 3rem;
+    }
+
+    .nav-links{
+        gap: 20px;
+    }
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px){
+
+    .navbar{
+        padding: 18px 5%;
+    }
+
+    .nav-links{
+        display: none;
+    }
+
+    .hero-content h1{
+        font-size: 2.3rem;
+    }
+
+    .hero-content p{
+        font-size: 1rem;
+    }
+
+    .hero-content button{
+        padding: 12px 28px;
+    }
+
+    .section-title h2{
+        font-size: 2rem;
+    }
+
+}
+
+
+
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px){
+
+    .hero-content h1{
+        font-size: 2rem;
+    }
+
+    .logo{
+        font-size: 1.6rem;
+    }
+
+    .nav-icons{
+        gap: 15px;
+    }
+
+}

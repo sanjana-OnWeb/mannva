@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | Mannva</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+
+
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar product-navbar">
+
+        <div class="logo">
+            Mannva
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <div class="nav-icons">
+
+            <a href="wishlist.html">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="products-hero">
+
+        <h1>My Profile 👤</h1>
+
+        <p>
+            Save your personal details
+        </p>
+
+    </section>
+
+
+
+
+
+    <!-- ================= PROFILE ================= -->
+
+    <section class="products-page">
+
+        <div style="
+            max-width:500px;
+            margin:auto;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.08);
+        ">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                style="
+                    width:100%;
+                    padding:15px;
+                    margin-bottom:20px;
+                    border:none;
+                    border-radius:12px;
+                    background:#f3f3f3;
+                    font-size:1rem;
+                    outline:none;
+                "
+            >
+
+
+
+
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Enter your location"
+                style="
+                    width:100%;
+                    padding:15px;
+                    margin-bottom:20px;
+                    border:none;
+                    border-radius:12px;
+                    background:#f3f3f3;
+                    font-size:1rem;
+                    outline:none;
+                "
+            >
+
+
+
+
+
+            <button
+                onclick="saveProfile()"
+                style="
+                    width:100%;
+                    padding:15px;
+                    border:none;
+                    border-radius:50px;
+                    background:#2e7d32;
+                    color:white;
+                    font-size:1rem;
+                    font-weight:600;
+                    cursor:pointer;
+                    margin-bottom:15px;
+                "
+            >
+                Save Profile
+            </button>
+
+
+
+
+
+            <button
+                onclick="deleteProfile()"
+                style="
+                    width:100%;
+                    padding:15px;
+                    border:none;
+                    border-radius:50px;
+                    background:#e63946;
+                    color:white;
+                    font-size:1rem;
+                    font-weight:600;
+                    cursor:pointer;
+                "
+            >
+                Delete Profile
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <script src="js/profile.js"></script>
+
+</body>
+
+</html>

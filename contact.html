@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Mannva</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar product-navbar">
+
+        <div class="logo">
+            Mannva
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <div class="nav-icons">
+
+            <a href="wishlist.html">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="products-hero">
+
+        <h1>Contact Us 📞</h1>
+
+        <p>
+            We'd love to hear from you
+        </p>
+
+    </section>
+
+
+
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section style="
+        padding:100px 8%;
+        background:#f8f6f1;
+    ">
+
+        <div style="
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:40px;
+        ">
+
+
+
+
+
+            <!-- CONTACT INFO -->
+
+            <div style="
+                background:white;
+                padding:40px;
+                border-radius:25px;
+                box-shadow:0 10px 30px rgba(0,0,0,0.08);
+            ">
+
+                <h2 style="
+                    color:#1b4332;
+                    margin-bottom:30px;
+                    font-size:2rem;
+                ">
+                    Get In Touch
+                </h2>
+
+
+
+
+
+                <div style="margin-bottom:30px;">
+
+                    <h3 style="
+                        color:#2e7d32;
+                        margin-bottom:10px;
+                    ">
+                        Email
+                    </h3>
+
+                    <p style="color:#555;">
+                        mannva@xxxx
+                    </p>
+
+                </div>
+
+
+
+
+
+                <div style="margin-bottom:30px;">
+
+                    <h3 style="
+                        color:#2e7d32;
+                        margin-bottom:10px;
+                    ">
+                        Phone
+                    </h3>
+
+                    <p style="color:#555;">
+                        +91XXXXXXXXX
+                    </p>
+
+                </div>
+
+
+
+
+
+                <div>
+
+                    <h3 style="
+                        color:#2e7d32;
+                        margin-bottom:10px;
+                    ">
+                        Location
+                    </h3>
+
+                    <p style="color:#555;">
+                        Chennai, Tamil Nadu
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- CONTACT FORM -->
+
+            <div style="
+                background:white;
+                padding:40px;
+                border-radius:25px;
+                box-shadow:0 10px 30px rgba(0,0,0,0.08);
+            ">
+
+                <h2 style="
+                    color:#1b4332;
+                    margin-bottom:30px;
+                    font-size:2rem;
+                ">
+                    Send Message
+                </h2>
+
+
+
+
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    style="
+                        width:100%;
+                        padding:15px;
+                        margin-bottom:20px;
+                        border:none;
+                        border-radius:12px;
+                        background:#f3f3f3;
+                        outline:none;
+                        font-size:1rem;
+                    "
+                >
+
+
+
+
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    style="
+                        width:100%;
+                        padding:15px;
+                        margin-bottom:20px;
+                        border:none;
+                        border-radius:12px;
+                        background:#f3f3f3;
+                        outline:none;
+                        font-size:1rem;
+                    "
+                >
+
+
+
+
+
+                <textarea
+                    placeholder="Your Message"
+                    rows="6"
+                    style="
+                        width:100%;
+                        padding:15px;
+                        margin-bottom:20px;
+                        border:none;
+                        border-radius:12px;
+                        background:#f3f3f3;
+                        outline:none;
+                        font-size:1rem;
+                        resize:none;
+                    "
+                ></textarea>
+
+
+
+
+
+                <button
+                    onclick="showMessage()"
+                    style="
+                        width:100%;
+                        padding:15px;
+                        border:none;
+                        border-radius:50px;
+                        background:#2e7d32;
+                        color:white;
+                        font-size:1rem;
+                        font-weight:600;
+                        cursor:pointer;
+                    "
+                >
+                    Send Message
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <script>
+
+        function showMessage(){
+
+            alert("Message Sent Successfully 👍");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
